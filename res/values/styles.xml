@@ -1,0 +1,15 @@
+<resources>
+    <style name="Slipi" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#0E1224</item>
+        <item name="android:colorAccent">#C7B9FF</item>
+        <item name="android:colorBackground">#141A31</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">#00000000</item>
+        <item name="android:navigationBarColor">#101428</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <color name="sky">#25294E</color>
+</resources>

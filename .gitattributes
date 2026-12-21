@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.jar binary
+*.so binary
+*.ttf binary
+*.wav binary
+*.tflite binary
+*.png binary
+*.jpg binary

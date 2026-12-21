@@ -1,0 +1,35 @@
+# Dossiers de compilation et de développement
+/build/
+/.gradle/
+/.idea/
+/.vscode/
+local.properties
+*.iml
+*.apk
+*.aab
+*.idsig
+*.class
+*.dex
+*.log
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+
+# Clés de signature, paramètres privés et données personnelles
+signature/
+*.p12
+*.pwd
+*.jks
+*.keystore
+*.pem
+*.key
+.env
+.env.*
+qaAssets/
+*.pcm
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.zip
