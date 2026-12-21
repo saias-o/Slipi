@@ -79,9 +79,15 @@ adb install -r ../build/Slipi-qa.apk
 adb shell am instrument -w fr.slipi.qa/fr.slipi.app.QA
 ```
 
+## Licence
+
+Le code original de Slipi, y compris celui de la version 1.3, est distribué sous la [licence publique générale GNU version 3 uniquement](LICENSE) (`GPL-3.0-only`).
+
+Tu peux étudier, modifier et redistribuer Slipi selon les conditions de cette licence. Le logiciel est fourni sans garantie. Les composants tiers conservent leurs licences respectives.
+
 ## Composants
 
 - [YAMNet de Google Research](https://github.com/tensorflow/models/tree/master/research/audioset/yamnet), modèle [MediaPipe float32 version 1](https://storage.googleapis.com/mediapipe-models/audio_classifier/yamnet/float32/1/yamnet.tflite), Apache 2.0. La liste des 521 classes est intégrée au fichier.
-- [Google AI Edge LiteRT](https://github.com/google-ai-edge/LiteRT) 1.4.0, composants litert et litert-api, Apache 2.0. Les fichiers de licence sont dans assets.
-- [Manrope](https://github.com/google/fonts/tree/main/ofl/manrope), The Manrope Project Authors, SIL OFL 1.1.
+- [Google AI Edge LiteRT](https://github.com/google-ai-edge/LiteRT) 1.4.0, composants litert et litert-api, [Apache 2.0](assets/Apache-2.0.txt). Les [mentions du moteur](assets/LiteRT-LICENSE.txt) sont incluses.
+- [Manrope](https://github.com/google/fonts/tree/main/ofl/manrope), The Manrope Project Authors, [SIL OFL 1.1](assets/OFL.txt).
 - Les sons de vérification provenaient d’[ESC-50 de Karol J. Piczak](https://github.com/karolpiczak/ESC-50) et d’une voix de synthèse locale. Ils n’ont pas servi à entraîner le modèle et ne figurent pas dans l’APK.
